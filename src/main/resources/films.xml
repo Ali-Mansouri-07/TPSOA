@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cinema>
+    <film id="1">
+        <titre>Inception</titre>
+        <realisateur>Christopher Nolan</realisateur>
+        <annee>2010</annee>
+        <duree>148</duree>
+    </film>
+    <film id="2">
+        <titre>La La Land</titre>
+        <realisateur>Damien Chazelle</realisateur>
+        <annee>2016</annee>
+        <duree>128</duree>
+    </film>
+</cinema>
